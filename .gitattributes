@@ -1,1 +1,14 @@
+. filter=lfs diff=lfs merge=lfs -text
+implicit-hate filter=lfs diff=lfs merge=lfs -text
+The[[:space:]]Gab[[:space:]]Hate[[:space:]]Corpus.json filter=lfs diff=lfs merge=lfs -text
+TweetBLM.zip filter=lfs diff=lfs merge=lfs -text
+Are[[:space:]]You[[:space:]]a[[:space:]]Racist.zip filter=lfs diff=lfs merge=lfs -text
+cross_eval.tar.gz filter=lfs diff=lfs merge=lfs -text
+EMNLP2019-MA_in_the_Wild-Code_and_Data-20260215T063734Z-1-001.zip filter=lfs diff=lfs merge=lfs -text
+GabHateCorpus_annotations.tsv filter=lfs diff=lfs merge=lfs -text
+hate-speech-and-offensive-language-master.zip filter=lfs diff=lfs merge=lfs -text
+README.md filter=lfs diff=lfs merge=lfs -text
+sbic filter=lfs diff=lfs merge=lfs -text
+GPT-3[[:space:]]Curie[[:space:]]generated[[:space:]]synthetic[[:space:]]datasets.zip filter=lfs diff=lfs merge=lfs -text
+hate-speech-dataset-master.zip filter=lfs diff=lfs merge=lfs -text
 * filter=lfs diff=lfs merge=lfs -text
